@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Doctors | MediLink Healthcare</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar-header">
+        <div class="nav-container">
+            <a href="index.html" class="logo"><i class="fas fa-heartbeat"></i> MediLink<span>Healthcare</span></a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="departments.html" class="nav-link">Departments</a>
+                <a href="doctors.html" class="nav-link active">Doctors</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="contact.html" class="cta-btn-nav">Book Appointment</a>
+                <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main class="page-top-padding">
+        <section class="page-banner text-center">
+            <div class="container">
+                <h1>Our Medical Specialists</h1>
+                <p>Connect with our verified, board-certified medical consultants across multiple medical fields.</p>
+            </div>
+        </section>
+
+        <section class="doctors-directory-section section-padding">
+            <div class="container">
+                <div class="filter-controls-wrapper text-center reveal">
+                    <button class="filter-btn active" data-filter="all">All Specialties</button>
+                    <button class="filter-btn" data-filter="cardiology">Cardiology</button>
+                    <button class="filter-btn" data-filter="neurology">Neurology</button>
+                    <button class="filter-btn" data-filter="pediatrics">Pediatrics</button>
+                </div>
+
+                <div class="doctors-grid target-filter-grid">
+                    <div class="glass-card doctor-profile-card reveal" data-specialty="cardiology">
+                        <div class="doctor-large-avatar"><i class="fas fa-user-md"></i></div>
+                        <div class="doc-body-details">
+                            <h3>Dr. Anand Kumar</h3>
+                            <span class="badge-spec">Cardiology</span>
+                            <p class="qualification">MD, DM (Cardiology)</p>
+                            <p class="experience"><i class="fas fa-calendar-alt"></i> 14+ Years Active Practice</p>
+                            <a href="contact.html" class="btn btn-primary btn-block">Schedule Visit</a>
+                        </div>
+                    </div>
+
+                    <div class="glass-card doctor-profile-card reveal" data-specialty="neurology">
+                        <div class="doctor-large-avatar"><i class="fas fa-user-md"></i></div>
+                        <div class="doc-body-details">
+                            <h3>Dr. Shalini Iyer</h3>
+                            <span class="badge-spec">Neurology</span>
+                            <p class="qualification">MD, DNB (Neurology)</p>
+                            <p class="experience"><i class="fas fa-calendar-alt"></i> 11+ Years Active Practice</p>
+                            <a href="contact.html" class="btn btn-primary btn-block">Schedule Visit</a>
+                        </div>
+                    </div>
+
+                    <div class="glass-card doctor-profile-card reveal" data-specialty="pediatrics">
+                        <div class="doctor-large-avatar"><i class="fas fa-user-md"></i></div>
+                        <div class="doc-body-details">
+                            <h3>Dr. Rajesh Pillai</h3>
+                            <span class="badge-spec">Pediatrics</span>
+                            <p class="qualification">MD, Diploma in Child Health</p>
+                            <p class="experience"><i class="fas fa-calendar-alt"></i> 9+ Years Active Practice</p>
+                            <a href="contact.html" class="btn btn-primary btn-block">Schedule Visit</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container text-center">
+            <p>&copy; 2026 MediLink Healthcare. Fully verified specialists.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

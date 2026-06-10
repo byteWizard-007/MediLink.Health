@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediLink Healthcare | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="loader" class="loader-container">
+        <div class="spinner"></div>
+    </div>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <header class="navbar-header">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-heartbeat"></i> MediLink<span>Healthcare</span>
+            </a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="departments.html" class="nav-link">Departments</a>
+                <a href="doctors.html" class="nav-link">Doctors</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="contact.html" class="nav-btn-mobile">Book Appointment</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="contact.html" class="cta-btn-nav">Book Appointment</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-bg-decor">
+                <div class="bubble bubble-1"></div>
+                <div class="bubble bubble-2"></div>
+            </div>
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <span class="hero-tag">Welcome to MediLink</span>
+                    <h1>Your Health, <br>Our Priority</h1>
+                    <p>Providing world-class healthcare services with compassion, innovation, and excellence. Your journey to optimal wellness begins with trusted experts.</p>
+                    <div class="hero-btns">
+                        <a href="contact.html" class="btn btn-primary">Book Appointment</a>
+                        <a href="doctors.html" class="btn btn-secondary">Find Doctors</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper reveal">
+                    <div class="hero-illustration">
+                        <div class="main-circle">
+                            <i class="fas fa-user-md medical-main-icon"></i>
+                        </div>
+                        <div class="floating-icon icon-1"><i class="fas fa-stethoscope"></i></div>
+                        <div class="floating-icon icon-2"><i class="fas fa-pills"></i></div>
+                        <div class="floating-icon icon-3"><i class="fas fa-dna"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="trusted-section container">
+            <div class="trusted-grid">
+                <div class="glass-card trusted-card reveal">
+                    <i class="fas fa-award card-icon"></i>
+                    <h3>15+ Years</h3>
+                    <p>Of elite, dedicated clinical medical experience.</p>
+                </div>
+                <div class="glass-card trusted-card reveal">
+                    <i class="fas fa-user-nurse card-icon"></i>
+                    <h3>Expert Doctors</h3>
+                    <p>Specialists committed to your ongoing recovery.</p>
+                </div>
+                <div class="glass-card trusted-card reveal">
+                    <i class="fas fa-smile card-icon"></i>
+                    <h3>Happy Patients</h3>
+                    <p>Thousands of families trusting our regular care.</p>
+                </div>
+                <div class="glass-card trusted-card reveal">
+                    <i class="fas fa-hospital-alt card-icon"></i>
+                    <h3>Advanced Facilities</h3>
+                    <p>Modern diagnostic tools and operating theatres.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-preview-section section-padding">
+            <div class="container">
+                <div class="section-title text-center reveal">
+                    <h2>Patient-Centered Care Infrastructure</h2>
+                    <p>Discover how we redefine safety, diagnosis speeds, and premium modern treatment strategies.</p>
+                </div>
+                
+                <div class="zigzag-row reveal">
+                    <div class="zigzag-image">
+                        <div class="placeholder-img-premium">
+                            <i class="fas fa-microscope generic-img-icon"></i>
+                        </div>
+                    </div>
+                    <div class="zigzag-text">
+                        <span class="sub-title">Advanced Diagnostics</span>
+                        <h3>Precision Laboratory Screening</h3>
+                        <p>Our infrastructure hosts elite modern scanner variants capable of tracing baseline vulnerabilities swiftly. We emphasize structural accuracy to ensure secondary therapies proceed seamlessly, bypassing standard multi-day processing bottlenecks entirely.</p>
+                        <a href="about.html" class="text-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="zigzag-row reverse reveal">
+                    <div class="zigzag-image">
+                        <div class="placeholder-img-premium">
+                            <i class="fas fa-clinic-medical generic-img-icon"></i>
+                        </div>
+                    </div>
+                    <div class="zigzag-text">
+                        <span class="sub-title">Premium Comfort</span>
+                        <h3>Empathetic Recovery Environments</h3>
+                        <p>Healing relies heavily on peaceful surrounding ecosystems. Every inpatient layout presents optimized solar exposure, continuous air purification cycles, and architectural dampening structures to maintain an environment of uninterrupted rest.</p>
+                        <a href="about.html" class="text-link">Explore Facilities <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="departments-section section-padding light-bg">
+            <div class="container">
+                <div class="section-title text-center reveal">
+                    <h2>Our Medical Specialties</h2>
+                    <p>Comprehensive clinical options managed by specialized, board-certified medical chiefs.</p>
+                </div>
+                <div class="departments-grid">
+                    <div class="glass-card dept-card reveal">
+                        <i class="fas fa-heartbeat dept-icon"></i>
+                        <h3>Cardiology</h3>
+                        <p>Advanced cardiovascular testing, structural screenings, and non-invasive rhythm restoration procedures.</p>
+                    </div>
+                    <div class="glass-card dept-card reveal">
+                        <i class="fas fa-brain dept-icon"></i>
+                        <h3>Neurology</h3>
+                        <p>Comprehensive neurological assessment, neurovascular maintenance, and intensive sleep pathway diagnostics.</p>
+                    </div>
+                    <div class="glass-card dept-card reveal">
+                        <i class="fas fa-bone dept-icon"></i>
+                        <h3>Orthopedics</h3>
+                        <p>Anatomical alignment restoration, joint replacements, and targeted skeletal rehabilitation matrices.</p>
+                    </div>
+                    <div class="glass-card dept-card reveal">
+                        <i class="fas fa-child dept-icon"></i>
+                        <h3>Pediatrics</h3>
+                        <p>Gentle, comprehensive growth monitoring, neonatal screening, and specialized immunizations.</p>
+                    </div>
+                    <div class="glass-card dept-card reveal">
+                        <i class="fas fa-allergies dept-icon"></i>
+                        <h3>Dermatology</h3>
+                        <p>Advanced therapeutic skin intervention, laser-assisted micro-treatments, and allergen detection maps.</p>
+                    </div>
+                    <div class="glass-card dept-card reveal">
+                        <i class="fas fa-stethoscope dept-icon"></i>
+                        <h3>General Medicine</h3>
+                        <p>Preventative wellness exams, chronic care oversight, and comprehensive metabolic evaluations.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="why-choose-section section-padding">
+            <div class="container">
+                <div class="section-title text-center reveal">
+                    <h2>Why Discriminating Patients Choose Us</h2>
+                    <p>We balance rigid clinical metrics with responsive, warm human support frameworks.</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-box reveal">
+                        <div class="feature-icon-wrapper"><i class="fas fa-user-shield"></i></div>
+                        <h4>Expert Specialists</h4>
+                        <p>Our practitioners possess verified track records from globally ranked institutional systems.</p>
+                    </div>
+                    <div class="feature-box reveal">
+                        <div class="feature-icon-wrapper"><i class="fas fa-laptop-medical"></i></div>
+                        <h4>Advanced Equipment</h4>
+                        <p>Continuous investment guarantees access to cutting-edge low-radiation imaging equipment.</p>
+                    </div>
+                    <div class="feature-box reveal">
+                        <div class="feature-icon-wrapper"><i class="fas fa-hand-holding-heart"></i></div>
+                        <h4>Patient-Centered Care</h4>
+                        <p>Treatments are strictly customized around individual schedules, comfort choices, and pacing preferences.</p>
+                    </div>
+                    <div class="feature-box reveal">
+                        <div class="feature-icon-wrapper"><i class="fas fa-ambulance"></i></div>
+                        <h4>Emergency Support</h4>
+                        <p>Our dedicated critical stabilization units remain permanently active, 24 hours a day.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="doctors-showcase section-padding light-bg">
+            <div class="container">
+                <div class="section-title text-center reveal">
+                    <h2>Meet Our Leading Consultants</h2>
+                    <p>Direct accessibility to recognized, elite health researchers and compassionate caregivers.</p>
+                </div>
+                <div class="doctors-grid">
+                    <div class="glass-card doctor-card reveal">
+                        <div class="doctor-avatar-placeholder">
+                            <i class="fas fa-user-md"></i>
+                        </div>
+                        <div class="doctor-info">
+                            <h4>Dr. Anand Kumar</h4>
+                            <p class="doc-spec">Chief Cardiologist</p>
+                            <p class="doc-exp"><i class="fas fa-history"></i> 14+ Years Experience</p>
+                            <a href="doctors.html" class="btn btn-secondary btn-small">View Profile</a>
+                        </div>
+                    </div>
+                    <div class="glass-card doctor-card reveal">
+                        <div class="doctor-avatar-placeholder">
+                            <i class="fas fa-user-md"></i>
+                        </div>
+                        <div class="doctor-info">
+                            <h4>Dr. Shalini Iyer</h4>
+                            <p class="doc-spec">Senior Neurologist</p>
+                            <p class="doc-exp"><i class="fas fa-history"></i> 11+ Years Experience</p>
+                            <a href="doctors.html" class="btn btn-secondary btn-small">View Profile</a>
+                        </div>
+                    </div>
+                    <div class="glass-card doctor-card reveal">
+                        <div class="doctor-avatar-placeholder">
+                            <i class="fas fa-user-md"></i>
+                        </div>
+                        <div class="doctor-info">
+                            <h4>Dr. Rajesh Pillai</h4>
+                            <p class="doc-spec">Pediatrics Specialist</p>
+                            <p class="doc-exp"><i class="fas fa-history"></i> 9+ Years Experience</p>
+                            <a href="doctors.html" class="btn btn-secondary btn-small">View Profile</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="process-section section-padding">
+            <div class="container">
+                <div class="section-title text-center reveal">
+                    <h2>Your Path to Complete Recovery</h2>
+                    <p>A streamlined, highly structured workflow designed to maximize your comfort and treatment clarity.</p>
+                </div>
+                <div class="timeline-container">
+                    <div class="timeline-step reveal">
+                        <div class="timeline-badge">1</div>
+                        <div class="timeline-content-box">
+                            <h4>Book Appointment</h4>
+                            <p>Utilize our encrypted digital intake system or direct support channels to anchor an optimized calendar slot instantly.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-step reverse reveal">
+                        <div class="timeline-badge">2</div>
+                        <div class="timeline-content-box">
+                            <h4>Consult Doctor</h4>
+                            <p>Engage in deep, relaxed conversational assessments with matching specialized consultants to evaluate your symptoms.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-step reveal">
+                        <div class="timeline-badge">3</div>
+                        <div class="timeline-content-box">
+                            <h4>Comprehensive Diagnosis</h4>
+                            <p>Undergo target screening utilizing onsite testing tools to quickly pinpoint biological functional variances.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-step reverse reveal">
+                        <div class="timeline-badge">4</div>
+                        <div class="timeline-content-box">
+                            <h4>Advanced Treatment</h4>
+                            <p>Deploy carefully curated combinations of modern therapeutics, targeted habits adjustments, or minor micro-procedures.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-step reveal">
+                        <div class="timeline-badge">5</div>
+                        <div class="timeline-content-box">
+                            <h4>Monitored Recovery</h4>
+                            <p>Receive proactive, ongoing digital health check-ins to lock in structural success and prevent relapse threats.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats-section section-padding light-bg">
+            <div class="container stats-grid">
+                <div class="stat-item reveal">
+                    <div class="stat-number" data-target="50000">0</div>
+                    <div class="stat-label">Happy Patients</div>
+                </div>
+                <div class="stat-item reveal">
+                    <div class="stat-number" data-target="100">0</div>
+                    <div class="stat-label">Expert Doctors</div>
+                </div>
+                <div class="stat-item reveal">
+                    <div class="stat-number" data-target="20">0</div>
+                    <div class="stat-label">Medical Specialties</div>
+                </div>
+                <div class="stat-item reveal">
+                    <div class="stat-number" data-target="15">0</div>
+                    <div class="stat-label">Years of Operation</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials-section section-padding">
+            <div class="container">
+                <div class="section-title text-center reveal">
+                    <h2>Voices of Restored Wellness</h2>
+                    <p>Read authentic, verified therapeutic outcomes experienced directly by our patient community.</p>
+                </div>
+                <div class="slider-wrapper reveal">
+                    <div class="testimonial-slider" id="testimonialSlider">
+                        <div class="testimonial-slide glass-card active">
+                            <p class="testimonial-text">"The diagnostic speed here saved our family crucial recovery hours. The modern facilities match top tier global standard settings."</p>
+                            <h5 class="patient-name">Meera Raghavan</h5>
+                            <span class="patient-meta">Cardiology Outpatient</span>
+                        </div>
+                        <div class="testimonial-slide glass-card">
+                            <p class="testimonial-text">"The pediatric wing is designed exceptionally well. It instantly removes clinical anxiety, putting children completely at ease."</p>
+                            <h5 class="patient-name">Karthik Sundaram</h5>
+                            <span class="patient-meta">Parent</span>
+                        </div>
+                        <div class="testimonial-slide glass-card">
+                            <p class="testimonial-text">"Impeccable structural cleanliness, clear billing policies, and incredibly respectful nursing team interventions throughout my care."</p>
+                            <h5 class="patient-name">Arun Kumar</h5>
+                            <span class="patient-meta">Orthopedic Patient</span>
+                        </div>
+                    </div>
+                    <div class="slider-controls">
+                        <button id="prevBtn" class="slider-btn" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+                        <button id="nextBtn" class="slider-btn" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="blog-preview section-padding light-bg">
+            <div class="container">
+                <div class="section-title text-center reveal">
+                    <h2>The Wellness Intelligence Journal</h2>
+                    <p>Evidence-based preventative strategies compiled directly by practicing hospital clinicians.</p>
+                </div>
+                <div class="blog-grid">
+                    <article class="glass-card blog-card reveal">
+                        <div class="blog-img-placeholder"><i class="fas fa-heartbeat"></i></div>
+                        <div class="blog-body">
+                            <span class="blog-date">June 08, 2026</span>
+                            <h4>Optimizing Modern Micro-Habits for Long-Term Cardiovascular Resilience</h4>
+                            <p>Simple structural daily activity adjustments can significantly lower resting blood pressure levels over time.</p>
+                            <a href="#" class="text-link">Read Research <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="glass-card blog-card reveal">
+                        <div class="blog-img-placeholder"><i class="fas fa-brain"></i></div>
+                        <div class="blog-body">
+                            <span class="blog-date">May 24, 2026</span>
+                            <h4>The Neurology of Deep Sleep: Shielding Brain Networks Against Stress</h4>
+                            <p>Explore the biochemical systems activated during deep sleep cycles that naturally clear toxic metabolic waste.</p>
+                            <a href="#" class="text-link">Read Research <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section section-padding">
+            <div class="container max-width-md">
+                <div class="section-title text-center reveal">
+                    <h2>Frequently Answered Questions</h2>
+                    <p>Clear, direct guidelines concerning intake protocols, emergency insurance maps, and medical visitation policies.</p>
+                </div>
+                <div class="faq-accordion reveal">
+                    <div class="faq-item">
+                        <button class="faq-trigger">
+                            <span>How do I secure a same-day specialist consultation slot?</span>
+                            <i class="fas fa-plus"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>Same-day evaluations are reserved for emergent symptoms or scheduled through early intake portal submissions before 08:00 AM daily. Please contact our main triage number for rapid processing.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-trigger">
+                            <span>Does your health system accept international insurance policies?</span>
+                            <i class="fas fa-plus"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>Yes. MediLink cooperates fully with major global and national health insurance providers. Our specialized billing coordinators handle all pre-authorization verifications directly.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-trigger">
+                            <span>What are the daily hospital visitation hours for critical care suites?</span>
+                            <i class="fas fa-plus"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>To support calm healing environments, standard visitation runs from 11:00 AM to 01:00 PM and 05:00 PM to 07:00 PM. Critical care units require custom passes issued by the attending medical chief.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-banner section-padding text-center">
+            <div class="container relative-layer reveal">
+                <h2>Quality Healthcare Starts Here</h2>
+                <p>Ensure elite protective care patterns for your family today. Our specialized medical consultants are ready to help.</p>
+                <div class="cta-actions">
+                    <a href="contact.html" class="btn btn-primary">Book Appointment Now</a>
+                    <a href="contact.html" class="btn btn-outline">Contact Us Directly</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo"><i class="fas fa-heartbeat"></i> MediLink</a>
+                <p>Bringing reliable, premium clinical expertise and innovative medical management models directly to your community.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home Base</a></li>
+                    <li><a href="about.html">Our History</a></li>
+                    <li><a href="departments.html">Specialty Hub</a></li>
+                    <li><a href="doctors.html">Active Consultants</a></li>
+                    <li><a href="contact.html">Intake Form</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Medical Divisions</h4>
+                <ul>
+                    <li><a href="departments.html">Cardio Care</a></li>
+                    <li><a href="departments.html">Neurology Clinic</a></li>
+                    <li><a href="departments.html">Skeletal Ortho</a></li>
+                    <li><a href="departments.html">Pediatric Unit</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Info</h4>
+                <p><i class="fas fa-envelope"></i> contact@medilinkhealthcare.com</p>
+                <p><i class="fas fa-phone-alt"></i> +91 98765 43210</p>
+                <p><i class="fas fa-map-marker-alt"></i> Coimbatore, Tamil Nadu, India</p>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 MediLink Healthcare. All rights reserved globally.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

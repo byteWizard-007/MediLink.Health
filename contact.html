@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Appointments | MediLink Healthcare</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar-header">
+        <div class="nav-container">
+            <a href="index.html" class="logo"><i class="fas fa-heartbeat"></i> MediLink<span>Healthcare</span></a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="departments.html" class="nav-link">Departments</a>
+                <a href="doctors.html" class="nav-link">Doctors</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="contact.html" class="cta-btn-nav">Book Appointment</a>
+                <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main class="page-top-padding">
+        <section class="page-banner text-center">
+            <div class="container">
+                <h1>Schedule an Appointment</h1>
+                <p>Connect with our hospital intake team today to secure your specialized medical consultation.</p>
+            </div>
+        </section>
+
+        <section class="contact-form-section section-padding">
+            <div class="container contact-grid-layout">
+                
+                <div class="glass-card contact-form-card reveal">
+                    <h2>Appointment Request Form</h2>
+                    <form id="appointmentForm" novalidate>
+                        <div class="form-group">
+                            <label for="patientName">Full Name *</label>
+                            <input type="text" id="patientName" name="name" placeholder="Enter your full name">
+                            <span class="error-msg" id="nameError">Name is required.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="patientEmail">Email Address *</label>
+                            <input type="email" id="patientEmail" name="email" placeholder="example@domain.com">
+                            <span class="error-msg" id="emailError">Please enter a valid email.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="patientPhone">Phone Number *</label>
+                            <input type="tel" id="patientPhone" name="phone" placeholder="+91 XXXXX XXXXX">
+                            <span class="error-msg" id="phoneError">Please enter a valid 10-digit phone number.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="deptSelect">Target Department *</label>
+                            <select id="deptSelect" name="department">
+                                <option value="">-- Choose Specialty Field --</option>
+                                <option value="cardiology">Cardiology Hub</option>
+                                <option value="neurology">Neurology Hub</option>
+                                <option value="orthopedics">Orthopedic Clinic</option>
+                                <option value="pediatrics">Pediatric Care</option>
+                            </select>
+                            <span class="error-msg" id="deptError">Please select a department field.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="patientMsg">Additional Context/Symptoms</label>
+                            <textarea id="patientMsg" name="message" rows="4" placeholder="Briefly share any relevant medical context..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Confirm Appointment Request</button>
+                    </form>
+                </div>
+
+                <div class="contact-sidebar reveal">
+                    <div class="glass-card sidebar-info-box">
+                        <h3>Hospital Location Info</h3>
+                        <p><i class="fas fa-map-marked-alt text-primary"></i> Coimbatore, Tamil Nadu, India</p>
+                        <p><i class="fas fa-phone-volume text-primary"></i> <strong>General Support:</strong> +91 98765 43210</p>
+                        <p><i class="fas fa-ambulance text-danger"></i> <strong>24/7 Emergency Line:</strong> +91 98765 43211</p>
+                    </div>
+
+                    <div class="glass-card sidebar-info-box">
+                        <h3>Working Hours</h3>
+                        <p><i class="fas fa-clock text-primary"></i> <strong>Outpatient Consultations:</strong> Mon - Sat (08:00 AM - 08:00 PM)</p>
+                        <p><i class="fas fa-heart text-danger"></i> <strong>Emergency Admissions:</strong> Open 24 Hours / 7 Days</p>
+                    </div>
+
+                    <div class="glass-card modern-map-placeholder text-center">
+                        <i class="fas fa-map-location-dot map-icon"></i>
+                        <h4>Interactive Map Panel</h4>
+                        <p>Coimbatore Facility Medical Center Hub</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container text-center">
+            <p>&copy; 2026 MediLink Healthcare. Secure HIPAA Compliant Intake Portal.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
